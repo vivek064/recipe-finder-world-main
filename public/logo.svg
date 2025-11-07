@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RecipeWorld logo">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#FDBA21"/>
+      <stop offset="100%" stop-color="#FF8A00"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#FFE8B0"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="32" fill="url(#g2)"/>
+  <g filter="url(#shadow)">
+    <!-- stylized chef hat -->
+    <path d="M128 54c-22 0-40 14-40 32 0 6 2 11 5 15-7 2-13 8-13 16 0 9 8 16 18 16h60c10 0 18-7 18-16 0-8-6-14-13-16 3-4 5-9 5-15 0-18-18-32-40-32z" fill="url(#g1)"/>
+    <rect x="76" y="136" width="104" height="20" rx="10" fill="#1F2937" opacity="0.08"/>
+    <!-- bowl -->
+    <path d="M84 140h88c0 28-22 52-44 52s-44-24-44-52z" fill="#FFEDD5" stroke="#F59E0B" stroke-width="4"/>
+    <!-- spoon -->
+    <path d="M170 156c10 0 18 8 18 18s-8 18-18 18c-6 0-11-3-14-8l-36-10 4-12 34 9c3-9 11-15 20-15z" fill="#F59E0B" opacity="0.8"/>
+  </g>
+</svg>
